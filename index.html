@@ -10,7 +10,7 @@
 
      ONDE EDITAR:
      • Telefone do WhatsApp .... bloco CONFIG no JavaScript final do arquivo
-     • Endereço e horário ...... seção #localizacao (procure "PENDENTE")
+     • Endereço, horário e telefone ... seção #localizacao e rodapé
      • Instagram ............... seção #localizacao e rodapé
      ============================================================ -->
 
@@ -826,6 +826,27 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
   color: var(--dourado);
 }
 .depoimento__estrelas svg { width: 16px; height: 16px; opacity: .32; }
+
+.nota {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px 36px;
+  max-width: 760px;
+  margin: 44px auto 0;
+  padding: 34px 36px;
+  border: 1px solid var(--linha-dourada);
+  border-radius: var(--raio);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .015));
+}
+.nota__valor { font-size: 3.6rem; font-weight: 800; line-height: 1; color: #fff; }
+.nota__valor small { margin-left: 4px; font-size: 1.1rem; font-weight: 600; color: var(--txt-3); }
+.nota__estrelas { margin-bottom: 8px; }
+.nota__estrelas svg { width: 20px; height: 20px; opacity: 1; }
+.nota__texto { font-size: .92rem; color: rgba(255, 255, 255, .8); }
+.nota__texto strong { color: #fff; }
+@media (max-width: 600px) { .nota { flex-direction: column; text-align: center; padding: 28px 22px; } .nota__estrelas { justify-content: center; } }
 .depoimento blockquote {
   font-size: .95rem;
   line-height: 1.7;
@@ -956,20 +977,6 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
   color: rgba(255, 255, 255, .86);
 }
 .info a:hover { color: var(--dourado); }
-
-.pendente {
-  display: inline-block;
-  padding: 1px 7px;
-  border: 1px dashed rgba(212, 168, 79, .45);
-  border-radius: 5px;
-  font-size: .62rem;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  color: var(--dourado);
-  vertical-align: middle;
-  white-space: nowrap;
-}
 
 .mapa {
   position: relative;
@@ -1234,7 +1241,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
     <nav class="nav" aria-label="Navegação principal">
       <a href="#inicio">Início</a>
       <a href="#diferenciais">Diferenciais</a>
-      <a href="#depoimentos">Depoimentos</a>
+      <a href="#depoimentos">Avaliações</a>
       <a href="#sobre">Sobre</a>
       <a href="#localizacao">Localização</a>
     </nav>
@@ -1252,7 +1259,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 <div class="menu-mobile" id="menu-mobile">
   <a href="#inicio">Início</a>
   <a href="#diferenciais">Diferenciais</a>
-  <a href="#depoimentos">Depoimentos</a>
+  <a href="#depoimentos">Avaliações</a>
   <a href="#sobre">Sobre</a>
   <a href="#localizacao">Localização</a>
   <a href="#" class="btn btn--ouro" data-wa>Peça agora</a>
@@ -1380,68 +1387,20 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
   <div class="container">
 
     <div class="revelar">
-      <span class="sobretitulo">Depoimentos</span>
+      <span class="sobretitulo">Avaliações</span>
       <h2 class="titulo">Quem prova,<br>recomenda</h2>
-      <p class="texto-lead">Este espaço é reservado para as avaliações reais dos nossos clientes.</p>
+      <p class="texto-lead">A Pizzaria Tamborlim é bem avaliada por quem já pediu e visitou a casa em Borborema.</p>
     </div>
 
-    <div class="depoimentos__grid">
-
-      <article class="depoimento revelar">
-        <span class="depoimento__demo">Demonstrativo</span>
-        <div class="depoimento__estrelas" aria-label="Avaliação a definir">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
+    <div class="nota revelar">
+      <div class="nota__valor">4,6<small>/5</small></div>
+      <div>
+        <div class="depoimento__estrelas nota__estrelas" role="img" aria-label="Nota 4,6 de 5">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
         </div>
-        <blockquote>Espaço reservado para o comentário do cliente. As avaliações reais serão publicadas aqui após a confirmação.</blockquote>
-        <div class="depoimento__autor">
-          <span class="depoimento__avatar" aria-hidden="true">?</span>
-          <div><strong>Nome do cliente</strong><span>Cliente Tamborlim</span></div>
-        </div>
-      </article>
-
-      <article class="depoimento revelar">
-        <span class="depoimento__demo">Demonstrativo</span>
-        <div class="depoimento__estrelas" aria-label="Avaliação a definir">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-        </div>
-        <blockquote>Espaço reservado para o comentário do cliente. As avaliações reais serão publicadas aqui após a confirmação.</blockquote>
-        <div class="depoimento__autor">
-          <span class="depoimento__avatar" aria-hidden="true">?</span>
-          <div><strong>Nome do cliente</strong><span>Cliente Tamborlim</span></div>
-        </div>
-      </article>
-
-      <article class="depoimento revelar">
-        <span class="depoimento__demo">Demonstrativo</span>
-        <div class="depoimento__estrelas" aria-label="Avaliação a definir">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 17.4 6.1 20.6l1.3-6.6L2.5 9.5l6.6-.8L12 2.5z"/></svg>
-        </div>
-        <blockquote>Espaço reservado para o comentário do cliente. As avaliações reais serão publicadas aqui após a confirmação.</blockquote>
-        <div class="depoimento__autor">
-          <span class="depoimento__avatar" aria-hidden="true">?</span>
-          <div><strong>Nome do cliente</strong><span>Cliente Tamborlim</span></div>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="aviso aviso--escuro revelar">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/>
-      </svg>
-      <p><strong>Conteúdo demonstrativo.</strong> Nenhuma avaliação foi inventada. Os depoimentos reais serão adicionados assim que os clientes autorizarem a publicação.</p>
+        <p class="nota__texto"><strong>275 avaliações</strong> de clientes</p>
+      </div>
+      <a class="btn btn--contorno" href="https://restaurantguru.com.br/Pizzaria-Tamborlim-Borborema" target="_blank" rel="noopener noreferrer">Ver avaliações</a>
     </div>
 
   </div>
@@ -1488,7 +1447,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
     <div class="revelar">
       <span class="sobretitulo">Localização</span>
       <h2 class="titulo">Venha nos visitar<br>ou peça de onde estiver</h2>
-      <p class="texto-lead">Estamos em Borborema – SP. Confira os dados de contato e o horário de funcionamento antes de sair de casa.</p>
+      <p class="texto-lead">Estamos na Rua Benjamin Constant, 225, em Borborema – SP. Venha nos visitar ou faça seu pedido pelo WhatsApp.</p>
     </div>
 
     <div class="localizacao__grid">
@@ -1503,8 +1462,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
           </div>
           <div>
             <h3>Endereço</h3>
-            <!-- PENDENTE: substitua pelo endereço oficial confirmado -->
-            <p>Borborema – SP<br><span class="pendente">Endereço a confirmar</span></p>
+            <p>Rua Benjamin Constant, 225<br>Borborema – SP</p>
           </div>
         </div>
 
@@ -1516,8 +1474,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
           </div>
           <div>
             <h3>Horário de funcionamento</h3>
-            <!-- PENDENTE: substitua pelo horário oficial confirmado -->
-            <p><span class="pendente">Horário a confirmar</span></p>
+            <p>Terça a domingo<br>A partir das 17h</p>
           </div>
         </div>
 
@@ -1530,7 +1487,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
           </div>
           <div>
             <h3>Contato</h3>
-            <p><a href="#" data-wa>Falar no WhatsApp</a><br><span class="pendente">Telefone a confirmar</span></p>
+            <p><a href="#" data-wa>WhatsApp: (16) 99708-5973</a><br><a href="tel:+551632663537">Telefone: (16) 3266-3537</a></p>
           </div>
         </div>
 
@@ -1542,8 +1499,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
           </div>
           <div>
             <h3>Instagram</h3>
-            <!-- PENDENTE: troque o link e o @ pelo perfil oficial -->
-            <p><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Perfil oficial</a><br><span class="pendente">@ a confirmar</span></p>
+            <p><a href="https://www.instagram.com/pizzariatamborlim/" target="_blank" rel="noopener noreferrer">@pizzariatamborlim</a></p>
           </div>
         </div>
 
@@ -1551,12 +1507,12 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 
       <div class="mapa revelar">
         <iframe
-          src="https://www.google.com/maps?q=Borborema,+SP,+Brasil&hl=pt-BR&z=14&output=embed"
-          title="Mapa de Borborema – SP"
+          src="https://www.google.com/maps?q=Rua+Benjamin+Constant,+225,+Borborema,+SP,+Brasil&hl=pt-BR&z=16&output=embed"
+          title="Mapa: Rua Benjamin Constant, 225, Borborema – SP"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
           allowfullscreen></iframe>
-        <a class="mapa__link" href="https://www.google.com/maps/search/?api=1&amp;query=Borborema,+SP,+Brasil" target="_blank" rel="noopener noreferrer">
+        <a class="mapa__link" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Benjamin+Constant,+225,+Borborema,+SP,+Brasil" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/>
           </svg>
@@ -1566,12 +1522,6 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 
     </div>
 
-    <div class="aviso aviso--escuro revelar">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/>
-      </svg>
-      <p><strong>Dados pendentes de confirmação.</strong> Endereço, horário, telefone e Instagram serão atualizados com as informações oficiais da Pizzaria Tamborlim.</p>
-    </div>
 
   </div>
 </section>
@@ -1627,7 +1577,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
         <ul>
           <li><a href="#inicio">Início</a></li>
           <li><a href="#diferenciais">Diferenciais</a></li>
-          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#depoimentos">Avaliações</a></li>
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#localizacao">Localização</a></li>
         </ul>
@@ -1636,8 +1586,9 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
       <div>
         <h4>Contato</h4>
         <ul>
-          <li><a href="#" data-wa>WhatsApp</a></li>
-          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="#" data-wa>WhatsApp: (16) 99708-5973</a></li>
+          <li><a href="tel:+551632663537">Telefone: (16) 3266-3537</a></li>
+          <li><a href="https://www.instagram.com/pizzariatamborlim/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
           <li><a href="#localizacao">Como chegar</a></li>
         </ul>
       </div>
@@ -1645,9 +1596,9 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
       <div>
         <h4>Onde estamos</h4>
         <ul>
+          <li>Rua Benjamin Constant, 225</li>
           <li>Borborema – SP</li>
-          <li>Endereço a confirmar</li>
-          <li>Horário a confirmar</li>
+          <li>Terça a domingo, a partir das 17h</li>
         </ul>
       </div>
 
@@ -1680,8 +1631,16 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
   "servesCuisine": ["Pizza", "Italiana"],
   "url": "https://davin170.github.io/pizzaria2/",
   "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80",
+  "telephone": "+55 16 3266-3537",
+  "sameAs": ["https://www.instagram.com/pizzariatamborlim/"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "17:00"
+  }],
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "Rua Benjamin Constant, 225",
     "addressLocality": "Borborema",
     "addressRegion": "SP",
     "addressCountry": "BR"
