@@ -988,6 +988,25 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
   border: 0;
   filter: saturate(.92) contrast(1.04);
 }
+.mapa__link {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid var(--linha-dourada);
+  border-radius: 999px;
+  background: rgba(13, 13, 13, .88);
+  backdrop-filter: blur(8px);
+  font-size: .76rem;
+  font-weight: 700;
+  color: #fff;
+  transition: background .25s, color .25s;
+}
+.mapa__link:hover { background: var(--dourado); color: #151515; }
+.mapa__link svg { width: 15px; height: 15px; }
 
 /* ============================================================
    13. CHAMADA FINAL
@@ -1807,6 +1826,12 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
           allowfullscreen></iframe>
+        <a class="mapa__link" href="https://www.google.com/maps/search/?api=1&amp;query=Borborema,+SP,+Brasil" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/>
+          </svg>
+          Abrir no Google Maps
+        </a>
       </div>
 
     </div>
